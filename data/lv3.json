@@ -1,0 +1,224 @@
+{
+    "lv3": [
+        {
+            "cost": [{
+                "Black": 0,
+                "Blue": 3,
+                "Green": 5,
+                "Red": 3,
+                "White": 3
+            }],
+            "color": "Black",
+            "point": 3
+        },
+        {
+            "cost": [{
+                "Black": 0,
+                "Blue": 0,
+                "Green": 0,
+                "Red": 7,
+                "White": 0
+            }],
+            "color": "Black",
+            "point": 4
+        },
+        {
+            "cost": [{
+                "Black": 3,
+                "Blue": 0,
+                "Green": 3,
+                "Red": 6,
+                "White": 0
+            }],
+            "color": "Black",
+            "point": 4
+        },
+        {
+            "cost": [{
+                "Black": 3,
+                "Blue": 0,
+                "Green": 0,
+                "Red": 7,
+                "White": 0
+            }],
+            "color": "Black",
+            "point": 5
+        },
+        {
+            "cost": [{
+                "Black": 5,
+                "Blue": 0,
+                "Green": 3,
+                "Red": 3,
+                "White": 3
+            }],
+            "color": "Blue",
+            "point": 3
+        },
+        {
+            "cost": [{
+                "Black": 0,
+                "Blue": 0,
+                "Green": 0,
+                "Red": 0,
+                "White": 7
+            }],
+            "color": "Blue",
+            "point": 4
+        },
+        {
+            "cost": [{
+                "Black": 3,
+                "Blue": 3,
+                "Green": 0,
+                "Red": 0,
+                "White": 6
+            }],
+            "color": "Blue",
+            "point": 4
+        },
+        {
+            "cost": [{
+                "Black": 0,
+                "Blue": 3,
+                "Green": 0,
+                "Red": 0,
+                "White": 7
+            }],
+            "color": "Blue",
+            "point": 5
+        },
+        {
+            "cost": [{
+                "Black": 3,
+                "Blue": 3,
+                "Green": 3,
+                "Red": 5,
+                "White": 0
+            }],
+            "color": "White",
+            "point": 3
+        },
+        {
+            "cost": [{
+                "Black": 7,
+                "Blue": 0,
+                "Green": 0,
+                "Red": 0,
+                "White": 0
+            }],
+            "color": "White",
+            "point": 4
+        },
+        {
+            "cost": [{
+                "Black": 6,
+                "Blue": 0,
+                "Green": 0,
+                "Red": 3,
+                "White": 3
+            }],
+            "color": "White",
+            "point": 4
+        },
+        {
+            "cost": [{
+                "Black": 7,
+                "Blue": 0,
+                "Green": 0,
+                "Red": 0,
+                "White": 3
+            }],
+            "color": "White",
+            "point": 5
+        },
+        {
+            "cost": [{
+                "Black": 3,
+                "Blue": 3,
+                "Green": 0,
+                "Red": 3,
+                "White": 5
+            }],
+            "color": "Green",
+            "point": 3
+        },
+        {
+            "cost": [{
+                "Black": 0,
+                "Blue": 7,
+                "Green": 0,
+                "Red": 0,
+                "White": 0
+            }],
+            "color": "Green",
+            "point": 4
+        },
+        {
+            "cost": [{
+                "Black": 0,
+                "Blue": 6,
+                "Green": 3,
+                "Red": 0,
+                "White": 3
+            }],
+            "color": "Green",
+            "point": 4
+        },
+        {
+            "cost": [{
+                "Black": 0,
+                "Blue": 7,
+                "Green": 3,
+                "Red": 0,
+                "White": 0
+            }],
+            "color": "Green",
+            "point": 5
+        },
+        {
+            "cost": [{
+                "Black": 3,
+                "Blue": 5,
+                "Green": 3,
+                "Red": 0,
+                "White": 3
+            }],
+            "color": "Red",
+            "point": 3
+        },
+        {
+            "cost": [{
+                "Black": 0,
+                "Blue": 0,
+                "Green": 7,
+                "Red": 0,
+                "White": 0
+            }],
+            "color": "Red",
+            "point": 4
+        },
+        {
+            "cost": [{
+                "Black": 0,
+                "Blue": 3,
+                "Green": 6,
+                "Red": 3,
+                "White": 0
+            }],
+            "color": "Red",
+            "point": 4
+        },
+        {
+            "cost": [{
+                "Black": 0,
+                "Blue": 0,
+                "Green": 7,
+                "Red": 3,
+                "White": 0
+            }],
+            "color": "Red",
+            "point": 5
+        }        
+    ]
+}
